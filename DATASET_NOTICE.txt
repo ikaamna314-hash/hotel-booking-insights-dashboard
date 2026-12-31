@@ -1,0 +1,1 @@
+hotel_bookings_sample.csv is SYNTHETIC starter data for testing only. Replace it with the original Hotel Booking Demand CSV saved as data/hotel_bookings.csv before submission. See README.md.
